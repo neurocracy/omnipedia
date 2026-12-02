@@ -1890,17 +1890,17 @@
         },
         {
             "name": "drupal/ban",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/ban.git",
-                "reference": "1.1.0"
+                "reference": "1.1.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ban-1.1.0.zip",
-                "reference": "1.1.0",
-                "shasum": "3231e573b2be1022758d44d7f029f71381bf5fd8"
+                "url": "https://ftp.drupal.org/files/projects/ban-1.1.1.zip",
+                "reference": "1.1.1",
+                "shasum": "90c1125daaf362f0b00f529aa9bdad413152770a"
             },
             "require": {
                 "drupal/core": "^11 || ^12"
@@ -1908,8 +1908,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.1.0",
-                    "datestamp": "1784307506",
+                    "version": "1.1.1",
+                    "datestamp": "1795080391",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -1940,11 +1940,15 @@
             ],
             "description": "Allows banning visits from specific IP addresses.",
             "homepage": "https://www.drupal.org/project/ban",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ban",
                 "issues": "https://www.drupal.org/project/issues/ban"
             },
-            "published-time": "2026-07-17T16:58:06+00:00"
+            "published-time": "2026-11-19T09:26:10+00:00"
         },
         {
             "name": "drupal/classy",
@@ -2586,26 +2590,26 @@
         },
         {
             "name": "drupal/ctools",
-            "version": "4.1.1",
+            "version": "4.1.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/ctools.git",
-                "reference": "4.1.1"
+                "reference": "4.1.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ctools-4.1.1.zip",
-                "reference": "4.1.1",
-                "shasum": "a04db6a0b6a22ddcfb9fe8f16955d55297b5da1c"
+                "url": "https://ftp.drupal.org/files/projects/ctools-4.1.2.zip",
+                "reference": "4.1.2",
+                "shasum": "d83e1f79258305ce72ad1e206c1395d0923b78eb"
             },
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.1.1",
-                    "datestamp": "1784926417",
+                    "version": "4.1.2",
+                    "datestamp": "1795482101",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2672,11 +2676,15 @@
             ],
             "description": "Provides a number of utility and helper APIs for Drupal developers and site builders.",
             "homepage": "https://www.drupal.org/project/ctools",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ctools",
                 "issues": "https://www.drupal.org/project/issues/ctools"
             },
-            "published-time": "2026-07-24T20:53:16+00:00"
+            "published-time": "2026-11-24T01:01:20+00:00"
         },
         {
             "name": "drupal/dblog_persistent",
@@ -3989,17 +3997,17 @@
         },
         {
             "name": "drupal/login_history",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/login_history.git",
-                "reference": "2.0.0"
+                "reference": "2.0.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/login_history-2.0.0.zip",
-                "reference": "2.0.0",
-                "shasum": "220ee8e159bcf8340ee9a9b42a7a6dd722b87359"
+                "url": "https://ftp.drupal.org/files/projects/login_history-2.0.1.zip",
+                "reference": "2.0.1",
+                "shasum": "a4359a0067f217ae02b0d7bd0c48602bf48f784b"
             },
             "require": {
                 "drupal/core": "^9.3 || ^10 || ^11"
@@ -4007,8 +4015,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.0",
-                    "datestamp": "1722358059",
+                    "version": "2.0.1",
+                    "datestamp": "1796235764",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4051,7 +4059,7 @@
                 "source": "https://git.drupalcode.org/project/login_history",
                 "issues": "https://www.drupal.org/project/issues/login_history"
             },
-            "published-time": "2024-07-30T16:44:56+00:00"
+            "published-time": "2026-12-02T17:46:54+00:00"
         },
         {
             "name": "drupal/login_security",
@@ -4286,20 +4294,20 @@
         },
         {
             "name": "drupal/metatag",
-            "version": "2.2.7",
+            "version": "2.2.8",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/metatag.git",
-                "reference": "2.2.7"
+                "reference": "2.2.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/metatag-2.2.7.zip",
-                "reference": "2.2.7",
-                "shasum": "c7516fb9e396af39b4f8b1b962873558552e31d6"
+                "url": "https://ftp.drupal.org/files/projects/metatag-2.2.8.zip",
+                "reference": "2.2.8",
+                "shasum": "2af8768009977bcd028917cbe670188ab9c7af5e"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/token": "^1.17"
             },
             "conflict": {
@@ -4323,8 +4331,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.2.7",
-                    "datestamp": "1794448328",
+                    "version": "2.2.8",
+                    "datestamp": "1796125836",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4361,7 +4369,7 @@
                 "issues": "https://www.drupal.org/project/issues/metatag",
                 "docs": "https://www.drupal.org/docs/8/modules/metatag"
             },
-            "published-time": "2026-11-12T01:51:48+00:00"
+            "published-time": "2026-12-01T11:49:14+00:00"
         },
         {
             "name": "drupal/moderated_content_bulk_publish",
