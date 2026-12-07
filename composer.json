@@ -260,6 +260,7 @@
     "drupal/webp": "^1.0",
     "drush/drush": "^13.6",
     "mnsami/composer-custom-directory-installer": "^2.2",
+    "phpmailer/phpmailer": "7.4.1 as 6.12.1",
     "react/async": "^4.1",
     "react/child-process": "^0.6.5",
     "react/event-loop": "^1.4",
