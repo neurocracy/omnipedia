@@ -14,7 +14,8 @@
   },
   "dependencies": {
     "corepack": "^0.30.0",
-    "cross-env": "^10.1.0"
+    "cross-env": "^10.1.0",
+    "cross-spawn": "^7.1.1"
   },
   "composerDependencies": {
     "drupal-ambientimpact-base": "workspace:^7",
