@@ -5477,26 +5477,26 @@
         },
         {
             "name": "drupal/pathologic",
-            "version": "2.0.0",
+            "version": "2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/pathologic.git",
-                "reference": "2.0.0"
+                "reference": "2.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/pathologic-2.0.0.zip",
-                "reference": "2.0.0",
-                "shasum": "619312d3b973a30cb556b8bc4d0a6b5475505d28"
+                "url": "https://ftp.drupal.org/files/projects/pathologic-2.1.0.zip",
+                "reference": "2.1.0",
+                "shasum": "1c3377fd83b242a05b1f370d4f68e97345cc0a42"
             },
             "require": {
-                "drupal/core": "^9 || ^10 || ^11"
+                "drupal/core": "^10.1 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.0",
-                    "datestamp": "1773879253",
+                    "version": "2.1.0",
+                    "datestamp": "1796402035",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5527,10 +5527,14 @@
             ],
             "description": "Helps avoid broken links and incorrect paths in content.",
             "homepage": "https://www.drupal.org/project/pathologic",
+            "keywords": [
+                "Content editing experience",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/pathologic"
             },
-            "published-time": "2026-03-19T00:13:51+00:00"
+            "published-time": "2026-12-04T16:33:34+00:00"
         },
         {
             "name": "drupal/pcb",
@@ -7114,26 +7118,26 @@
         },
         {
             "name": "drupal/username_enumeration_prevention",
-            "version": "1.4.0",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/username_enumeration_prevention.git",
-                "reference": "8.x-1.4"
+                "reference": "8.x-1.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/username_enumeration_prevention-8.x-1.4.zip",
-                "reference": "8.x-1.4",
-                "shasum": "29fab36a86de64694b3074d42ac948547459aea6"
+                "url": "https://ftp.drupal.org/files/projects/username_enumeration_prevention-8.x-1.5.zip",
+                "reference": "8.x-1.5",
+                "shasum": "4a35ba1c7405c39f50d5aba0bbca5b8d94a9af2e"
             },
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.4",
-                    "datestamp": "1725566327",
+                    "version": "8.x-1.5",
+                    "datestamp": "1796419780",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -7163,7 +7167,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/username_enumeration_prevention"
             },
-            "published-time": "2024-09-05T19:58:40+00:00"
+            "published-time": "2026-12-04T21:29:20+00:00"
         },
         {
             "name": "drupal/userprotect",
