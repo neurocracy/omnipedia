@@ -1628,7 +1628,7 @@
             "source": {
                 "type": "git",
                 "url": "https://forge.ambientimpact.com/drupal/ambientimpact-base.git",
-                "reference": "db76ab7426401f9fd4371469cab916e8e0ad8213"
+                "reference": "7587c3d79c3cf546d1b1ac185c103fb390616378"
             },
             "require": {
                 "drupal/ambientimpact_core": "^1.0@dev || ^2.0@dev || ^3.0@dev",
@@ -1653,7 +1653,7 @@
                 "docs": "https://github.com/Ambient-Impact/drupal-ambientimpact-base",
                 "source": "https://github.com/Ambient-Impact/drupal-ambientimpact-base"
             },
-            "time": "2026-05-19T23:40:39+00:00"
+            "time": "2026-12-15T00:34:08+00:00"
         },
         {
             "name": "drupal/ambientimpact_core",
@@ -1661,7 +1661,7 @@
             "source": {
                 "type": "git",
                 "url": "https://forge.ambientimpact.com/drupal/ambientimpact-core.git",
-                "reference": "e553b7639099e33222f2f8b8bc0cf40894f1d3a9"
+                "reference": "5f89d46f89a15b6c82eaca44f9c3f191af21e7f5"
             },
             "require": {
                 "drupal/core": "^10.4 || ^11.1",
@@ -1693,7 +1693,7 @@
                 "docs": "https://github.com/Ambient-Impact/drupal-ambientimpact-core",
                 "source": "https://github.com/Ambient-Impact/drupal-ambientimpact-core"
             },
-            "time": "2026-05-19T23:40:06+00:00"
+            "time": "2026-12-15T00:32:56+00:00"
         },
         {
             "name": "drupal/ambientimpact_icon",
@@ -1701,7 +1701,7 @@
             "source": {
                 "type": "git",
                 "url": "https://forge.ambientimpact.com/drupal/ambientimpact-icon.git",
-                "reference": "b00a793a7796f68974e475016a7ac01f6b14a9a6"
+                "reference": "e8814c756e9d3e34487807a4aadbbce9e025efc6"
             },
             "require": {
                 "drupal/ambientimpact_core": "^1.0@dev || ^2.0@dev || ^3.0@dev",
@@ -1725,7 +1725,7 @@
                 "docs": "https://github.com/Ambient-Impact/drupal-ambientimpact-icon",
                 "source": "https://github.com/Ambient-Impact/drupal-ambientimpact-icon"
             },
-            "time": "2026-07-24T00:04:44+00:00"
+            "time": "2026-12-15T00:33:09+00:00"
         },
         {
             "name": "drupal/ambientimpact_markdown",
@@ -1767,7 +1767,7 @@
             "source": {
                 "type": "git",
                 "url": "https://forge.ambientimpact.com/drupal/ambientimpact-media.git",
-                "reference": "087e3f3d8956d2e6f27076e0c3c836e42de4eab1"
+                "reference": "efcec9582f3327d3b1996627f4a2a0d0a0939fb8"
             },
             "require": {
                 "drupal/ambientimpact_core": "^2.0@dev || ^3.0@dev",
@@ -1797,7 +1797,7 @@
                 "docs": "https://github.com/Ambient-Impact/drupal-ambientimpact-media",
                 "source": "https://github.com/Ambient-Impact/drupal-ambientimpact-media"
             },
-            "time": "2026-08-08T14:33:47+00:00"
+            "time": "2026-12-15T00:33:26+00:00"
         },
         {
             "name": "drupal/ambientimpact_ux",
@@ -1805,7 +1805,7 @@
             "source": {
                 "type": "git",
                 "url": "https://forge.ambientimpact.com/drupal/ambientimpact-ux.git",
-                "reference": "fc0a9e2cf35980e45816aacee5b43c6e6ce30fa1"
+                "reference": "c2b9988f360616408316f67b69550d53d9718892"
             },
             "require": {
                 "drupal/ambientimpact_core": "^1.0@dev || ^2.0@dev || ^3.0@dev",
@@ -1832,7 +1832,7 @@
                 "docs": "https://github.com/Ambient-Impact/drupal-ambientimpact-ux",
                 "source": "https://github.com/Ambient-Impact/drupal-ambientimpact-ux"
             },
-            "time": "2026-05-19T23:40:32+00:00"
+            "time": "2026-12-15T00:33:45+00:00"
         },
         {
             "name": "drupal/autoban",
@@ -4628,12 +4628,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-block.git",
-                "reference": "760598b726bfb4ad845f14b8a00116967e8ea8de"
+                "reference": "9aeb984aeb97ca161d5fa911127aaf61b5d80d69"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-block/repository/archive.zip?sha=760598b726bfb4ad845f14b8a00116967e8ea8de",
-                "reference": "760598b726bfb4ad845f14b8a00116967e8ea8de",
+                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-block/repository/archive.zip?sha=9aeb984aeb97ca161d5fa911127aaf61b5d80d69",
+                "reference": "9aeb984aeb97ca161d5fa911127aaf61b5d80d69",
                 "shasum": ""
             },
             "require": {
@@ -4662,7 +4662,7 @@
                 "source": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-block",
                 "issues": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-block/-/issues"
             },
-            "time": "2026-10-04T16:23:19-04:00"
+            "time": "2026-12-17T10:32:22-05:00"
         },
         {
             "name": "drupal/omnipedia_changes",
@@ -4670,12 +4670,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-changes.git",
-                "reference": "46f30a0bba06c2aef1e8b85fa8ad2824f080abcb"
+                "reference": "4e36add315ca1a885cead88153a306262b6d7823"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-changes/repository/archive.zip?sha=46f30a0bba06c2aef1e8b85fa8ad2824f080abcb",
-                "reference": "46f30a0bba06c2aef1e8b85fa8ad2824f080abcb",
+                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-changes/repository/archive.zip?sha=4e36add315ca1a885cead88153a306262b6d7823",
+                "reference": "4e36add315ca1a885cead88153a306262b6d7823",
                 "shasum": ""
             },
             "require": {
@@ -4721,7 +4721,7 @@
                 "source": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-changes",
                 "issues": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-changes/-/issues"
             },
-            "time": "2026-08-12T17:18:24-04:00"
+            "time": "2026-12-17T10:32:27-05:00"
         },
         {
             "name": "drupal/omnipedia_content",
@@ -4729,12 +4729,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-content.git",
-                "reference": "34ccf43d7bf1d55d8f7816455d4c0e07a776c296"
+                "reference": "0cefcec51dda525bbebad44758d1d8dcf32be013"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-content/repository/archive.zip?sha=34ccf43d7bf1d55d8f7816455d4c0e07a776c296",
-                "reference": "34ccf43d7bf1d55d8f7816455d4c0e07a776c296",
+                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-content/repository/archive.zip?sha=0cefcec51dda525bbebad44758d1d8dcf32be013",
+                "reference": "0cefcec51dda525bbebad44758d1d8dcf32be013",
                 "shasum": ""
             },
             "require": {
@@ -4771,7 +4771,7 @@
                 "source": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-content",
                 "issues": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-content/-/issues"
             },
-            "time": "2026-10-26T08:47:07-04:00"
+            "time": "2026-12-17T10:33:15-05:00"
         },
         {
             "name": "drupal/omnipedia_core",
@@ -4991,12 +4991,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-media.git",
-                "reference": "100cb0e0b6309975b678acc40f94abca2e229ad9"
+                "reference": "2e09e971c5495e7419e0dc6690c8cb723b9f4e2f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-media/repository/archive.zip?sha=100cb0e0b6309975b678acc40f94abca2e229ad9",
-                "reference": "100cb0e0b6309975b678acc40f94abca2e229ad9",
+                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fmodules%2Fomnipedia-media/repository/archive.zip?sha=2e09e971c5495e7419e0dc6690c8cb723b9f4e2f",
+                "reference": "2e09e971c5495e7419e0dc6690c8cb723b9f4e2f",
                 "shasum": ""
             },
             "require": {
@@ -5030,7 +5030,7 @@
                 "source": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-media",
                 "issues": "https://gitlab.com/neurocracy/omnipedia/modules/omnipedia-media/-/issues"
             },
-            "time": "2026-10-26T08:47:12-04:00"
+            "time": "2026-12-17T10:33:21-05:00"
         },
         {
             "name": "drupal/omnipedia_menu",
@@ -5179,12 +5179,12 @@
             "source": {
                 "type": "git",
                 "url": "https://gitlab.com/neurocracy/omnipedia/omnipedia-theme.git",
-                "reference": "f6b6cac742fe80df9df4bdce76a5013f0d44dfd9"
+                "reference": "7c7229a61b6bf885535386fb938d58e39685dfdb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fomnipedia-theme/repository/archive.zip?sha=f6b6cac742fe80df9df4bdce76a5013f0d44dfd9",
-                "reference": "f6b6cac742fe80df9df4bdce76a5013f0d44dfd9",
+                "url": "https://gitlab.com/api/v4/projects/neurocracy%2Fomnipedia%2Fomnipedia-theme/repository/archive.zip?sha=7c7229a61b6bf885535386fb938d58e39685dfdb",
+                "reference": "7c7229a61b6bf885535386fb938d58e39685dfdb",
                 "shasum": ""
             },
             "require": {
@@ -5219,7 +5219,7 @@
                 "source": "https://gitlab.com/neurocracy/omnipedia/omnipedia-theme",
                 "issues": "https://gitlab.com/neurocracy/omnipedia/omnipedia-theme/-/issues"
             },
-            "time": "2026-10-04T16:24:56-04:00"
+            "time": "2026-12-17T10:33:27-05:00"
         },
         {
             "name": "drupal/omnipedia_user",
