@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "385fb5ca7a0a969de143542d27d32e91",
+    "content-hash": "a51772f7288da7e886192d614a33b559",
     "packages": [
         {
             "name": "8fold/commonmark-abbreviations",
